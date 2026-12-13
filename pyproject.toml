@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flockweave"
+version = "0.1.0"
+description = "Local-first multi-agent workflows in Python"
+requires-python = ">=3.10"
+readme = "README.md"
+license = {file = "LICENSE"}
+
+[tool.setuptools]
+py-modules = ["flockweave"]
